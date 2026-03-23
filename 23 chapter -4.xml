@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE book-part PUBLIC "-//DTD CUP-BITS Book Interchange DTD v1.2//EN" "https://dtd.cambridge.org/schemas/2021/09/CUP-BITS-book1.dtd"[]>
+<chapter number="4" title="Promotion: Integrated Web Communications">
+<label><target target-type = "page" id = "page-60">60</target></label>
+    <editor>
+        <name>George Zinkhan</name>
+        <affiliation>University of Georgia, USA
+		</affiliation>
+    </editor>
+
+    <section number="4.1" title="Introduction">
+        <paragraph>
+            Communication is the very heart of marketing, and for years companies have fashioned communication strategies based on print, radio, and TV media to broadcast their message, but times are changing.
+        </paragraph>
+        <paragraph>
+            In the age of the Internet, Benetton uses QuickTime VR to establish the atmosphere of its retail outlets, ABN Amro has a banner advertisement directly behind the goal at Internet soccer games, Sony provides downloadable audio clips of its latest CDs, and Voice of America makes available, via FTP, software for predicting high-frequency broadcast propagation.
+        </paragraph>
+        <paragraph>
+            These companies recognize that the Internet is an all-purpose communication medium for interacting with a wide variety of stakeholders. They know they must manage their brands and corporate image in cyberspace.
+        </paragraph>
+        <paragraph>
+            Integrated Internet Marketing (I2M) combines marketing strategy with Internet technology to achieve marketing goals.
+        </paragraph>
+    </section>
+
+    <section number="4.2" title="Internet technology for supporting marketing">
+        <description>
+            To understand the potential of Internet marketing, knowledge of different Internet tools is necessary.
+        </description>
+
+        <table number="4.1" title="Internet technologies">
+
+            <row>
+                <technology>Asynchronous text</technology>
+                <description>
+                    E-mail is generally used for one-to-one and one-to-few communications. Bulletin boards support many-to-many communication.
+                </description>
+                <examples>
+                    Cathay Pacific uses a bulletin board to advise customers. Claris uses bulletin boards to support exchange of ideas.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Synchronous text</technology>
+                <description>
+                    Chat enables several people to participate in real-time text-based discussion.
+                </description>
+                <examples>
+                    The American Booksellers Association uses chat to interview authors.
+                </examples>
+            </row>
+
+            <row>
+                <technology>File transfer</technology>
+                <description>
+                    File Transfer Protocol (FTP) permits the exchange of files across the Internet.
+                </description>
+                <examples>
+                    Oracle uses FTP to distribute trial versions of software.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Telnet</technology>
+                <description>
+                    Telnet enables an authorized user to connect to and run programs on another computer.
+                </description>
+                <examples>
+                    Library of Congress Information System is accessible using Telnet.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Audio</technology>
+                <description>
+                    Audio files are either downloaded and then played, or played as they are downloaded (streaming audio).
+                </description>
+                <examples>
+                    ABC uses RealAudio to deliver news bulletins.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Video</technology>
+                <description>
+                    Video files are either downloaded and played, or streamed.
+                </description>
+                <examples>
+                    PBS uses VDOnet technology to broadcast program samples.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Newswire</technology>
+                <description>
+                    An electronic newswire broadcasts stock prices, sports scores, and weather updates.
+                </description>
+                <examples>
+                    Companies use Pointcast for internal news distribution.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Search engine</technology>
+                <description>
+                    A search engine supports finding information on the Web using keywords or attributes.
+                </description>
+                <examples>
+                    Internet Air Fares allows users to search cheapest airfares.
+                </examples>
+            </row>
+
+            <row>
+                <technology>Virtual reality</technology>
+                <description>
+                     the Visitors can explore a location through full 360-degree as wall as zoom in and out
+                </description>
+                <examples>
+                    Honda uses QuickTime VR to enable prospective customers to view its latest models, both inside and outside.
+                </examples>
+            </row>
+
+        </table>
+    </section>
+	<document>
+    <section id="4.2.1">
+	<label><target target-type = "page" id = "page-63">63</target></label>
+        <title>The Web as an integrating technology</title>
+        <license>
+            Creative Commons-ShareAlike 4.0 International License
+            http://creativecommons.org/licenses/by-sa/4.0/
+        </license>
+        <content>
+            <paragraph>
+                The Web is the umbrella technology that can provide a single interface to each of the technologies previously described in Internet technologies.
+            </paragraph>
+            <paragraph>
+                The hypertext feature of the Web enables links to be created within a document or to another document anywhere on the Web. This supports rapid navigation of Web sites.
+            </paragraph>
+            <paragraph>
+                The multimedia capability means that a Web page can display graphics and videos and play sound and animations, as well as provide support for on-line forms and multiple windows.
+            </paragraph>
+            <paragraph>
+                The Web is the means by which a company can use a variety of Internet tools to interact with customers and other influential stakeholders.
+            </paragraph>
+            <paragraph>
+                It can shape and direct the dialogue between an organization and its stakeholders and define the organization's image.
+            </paragraph>
+        </content>
+    </section>
+
+    <section id="4.3">
+        <title>Integrated Internet Marketing</title>
+        <license>
+            Creative Commons-ShareAlike 4.0 International License
+            http://creativecommons.org/licenses/by-sa/4.0/
+        </license>
+        <content>
+            <paragraph>
+                The interactivity and multimedia capabilities of the Web, combined with other Internet facilities such as e-mail, present tools for interacting with customers.
+            </paragraph>
+            <paragraph>
+                The Web can also provide an interface to back-end applications such as databases and expert systems.
+            </paragraph>
+            <paragraph>
+                Consequently, the Internet offers an excellent basis for a variety of marketing tactics known as Integrated Internet Marketing (I2M).
+            </paragraph>
+            <paragraph>
+                I2M is the coordination of Internet facilities to market products and services, shape stakeholder attitudes, and maintain a corporate image.
+            </paragraph>
+        </content>
+    </section>
+
+    <figure id="4.1">
+        <title>Integrated Internet Marketing</title>
+        <diagram>
+            <center>Marketing Stakeholder Attitudes Corporate Image</center>
+            <nodes>
+                <node>Atmospherics</node>
+                <node>Employees</node>
+                <node>Litter</node>
+                <node>News stories</node>
+                <node>Signs</node>
+                <node>Personal experiences</node>
+                <node>Advertising</node>
+                <node>Word of mouth</node>
+                <node>Public relations</node>
+                <node>Products and services</node>
+                <node>Popular culture</node>
+            </nodes>
+        </diagram>
+    </figure>
+
+    <section id="4.3.1">
+        <title>The I2M matrix</title>
+        <license>
+            Creative Commons-ShareAlike 4.0 International License
+            http://creativecommons.org/licenses/by-sa/4.0/
+        </license>
+        <content>
+            <paragraph>
+                The I2M matrix can be used by firms to search systematically for opportunities for using the Internet to support marketing strategies.
+            </paragraph>
+            <paragraph>
+                Each cell of the matrix is a focal point for brainstorming, and an interactive version can stimulate thinking.
+            </paragraph>
+            <paragraph>
+                For example, Apple used a bulletin board called Evangelist to establish atmospherics and build a strong brand image among Macintosh users.
+            </paragraph>
+        </content>
+    </section>
+</document>
+
+<document>
+<label><target target-type = "page" id = "page-66">66</target></label>
+
+    <section id="4.3.2" title="News stories">
+        <license>Creative Commons ShareAlike 4.0 International</license>
+        <content>
+            Traditionally, organizations have relied on news media and advertisements to transmit their stories to the customer.
+            Naturally, the use of intermediaries can pose problems. For example, news stories, not reported as envisaged, can result
+            in the customer receiving a distorted, unintended message. When dealing with the Pentium hullabaloo, Intel's CEO Andy
+            Grove used the Internet to communicate directly with customers by posting its press release to its Web page, as does Reebok.
+        </content>
+    </section>
+
+    <section id="4.3.3" title="Advertising">
+        <license>Creative Commons ShareAlike 4.0 International</license>
+        <content>
+            The hyperlink, a key feature of the Web, permits a reader to jump to another Web site by clicking on a link.
+            An advertiser can place hyperlink signs or logos at relevant points on the Web so that interested readers may be enticed
+            to link to the advertiser's Web site. Hyperlinks are the billboards of the information highway. They are most valuable
+            when they appear on Web pages read by many potential consumers, such as CNN or USA Today. As it is very easy to record
+            the number of links from one page to another, it is relatively simple for advertisers to place a value on a particular
+            hyperlink and for the owners of these pages to demand an appropriate rent.
+        </content>
+    </section>
+
+    <section id="4.3.4" title="Atmospherics">
+        <license>Creative Commons ShareAlike 4.0 International</license>
+        <content>
+            A Web site is the information age's extension of society's long history of developing attractive artificial environments.
+            It parallels the Greek temple and Gothic cathedral of past centuries. These buildings were designed to evoke certain
+            feelings within visitors (e.g., reverence). Similarly, a Web site should achieve a specific emotional effect on the
+            visitor that prolongs browsing of a site.
+        </content>
+        <example>
+            Alberto's nightclub in Mountain View, California, stimulates interest by creating an aura of excitement and action.
+            The visual on its home page exudes the ethos of the club. The Web provides an opportunity for customers to experience
+            an organization's atmospherics without actually being there.
+        </example>
+    </section>
+
+    <section id="4.3.5" title="Employees">
+        <license>Creative Commons ShareAlike 4.0 International</license>
+        <content>
+            E-mail and bulletin boards have become effective methods of communicating with employees, particularly for highly
+            dispersed international organizations. Because policy changes can be distributed inexpensively and instantly, the
+            organization can gain a high degree of consistency in its communications with employees and other stakeholders.
+            Instead of an in-house newsletter, an intranet can be used to keep employees informed of company developments.
+            Previous issues of the newsletter can be made available, perhaps via a search engine, and there can be links to other
+            related articles. For example, a story on new health benefits can have links to the firm's benefits policy manual.
+        </content>
+        <additional>
+            Use of e-mail and the Web should lead to consistent internal communication, a necessary prerequisite of consistent
+            external communication with customers, suppliers, shareholders, and other parties. A well-informed employee is likely
+            to feel greater involvement with the organization and more able to perform effectively.
+        </additional>
+    </section>
+
+    <section id="4.3.6" title="Litter">
+        <license>Creative Commons ShareAlike 4.0 International</license>
+        <content>
+            The discarded Big Mac wrapper blowing across the highway does little for McDonald's corporate image. On the Internet,
+            an advertisement arriving along with other e-mail may be perceived by some readers as highly offensive electronic pollution.
+            Sending junk e-mail, also known as spamming, has aroused the ire of many Internet users, and America Online has taken
+            action to block e-mail from certain firms and accounts. Just as offensive to some Web surfers are large or inappropriate
+            graphics. These can be time polluters—wasting time and bandwidth as they load. Organizations need to ensure that their
+            Internet communications are not offensive or time-wasting to visitors.
+        </content>
+        <additional>
+            The Web makes it easy for unhappy consumers to create a Web site disparaging a company or product. A disgruntled Ford
+            owner has created a Web site for the Association of Flaming Ford Owners. Consequently, firms must monitor such sites
+            and Internet traffic about them to head off PR disasters.
+        </additional>
+    </section>
+
+    <section id="4.3.7" title="Signs">
+        <license>Creative Commons ShareAlike 4.0 International</license>
+        <content>
+            Most organizations prominently display their logos and other identifying signs on their buildings, packaging, and other
+            visual points of customer contact. There has been a clear transfer of this concept to the Web. A corporate logo frequently
+            is visually reinforced by placing it on each Web page.
+        </content>
+    </section>
+
+</document>
+
+<document>
+<label><target target-type = "page" id = "page-68">68</target></label>
+
+    <section id="4.3.8">
+        <title>Personal experience</title>
+        <license>Creative Commons-ShareAlike 4.0 International License</license>
+
+        <paragraph>
+            Customers often prefer to try products before buying, and some software providers take advantage of this preference. Qualcomm widely distributes a freeware version of Eudora Light, an e-mail package. Customers who adopt the freeware version can easily upgrade to a commercial version, which offers some appealing additional features. In Qualcomm's case, the incentive for the customer to upgrade is increased functionality.
+        </paragraph>
+
+        <paragraph>
+            Another approach is taken by game maker Storm Impact, which distributes TaskMaker as freeware. The full functionality of the game is available to play the first two tasks; however, the next eight tasks require payment of USD 25. On receipt of payment, a registration code to unlock the remaining tasks is e-mailed so that the next task can be tackled immediately. These examples support the notion of sampling—something which has previously been very difficult in the case of services and less tangible products.
+        </paragraph>
+    </section>
+
+    <section id="4.3.8.1">
+        <title>Word of mouth</title>
+        <license>Creative Commons-ShareAlike 4.0 International License</license>
+
+        <paragraph>
+            Gossip and idle chatter around the water fountain are now complemented by e-mail and bulletin boards. The impact of these electronic media can be significant, as even a ripple of discontent can spread rapidly. Bad news travels extremely fast on the Internet. News is not always bad; Land's End publishes customers' testimonials about its products.
+        </paragraph>
+
+        <paragraph>
+            Corporations need to monitor bulletin boards that discuss their products and those of their competitors. As a result, they can quickly detect emerging problems and respond to assertions that may be incorrect. Eavesdropping on customers' conversations is an important source of market intelligence, and it is becoming an important element of public relations. This was demonstrated when a flaw in the Pentium chip was revealed in an Internet message. The incident was quickly conveyed to millions of Pentium customers, who bombarded Intel with e-mail. Word of mouth does not adequately describe the situation when a single electronic message can reach hundreds of thousands of people in a matter of minutes. It is more like a tsunami gathering momentum and crashing on the corporate doorstep.
+        </paragraph>
+    </section>
+
+    <section id="4.3.9">
+        <title>Public relations</title>
+        <license>Creative Commons-ShareAlike 4.0 International License</license>
+
+        <paragraph>
+            When IBM announced its takeover bid for Lotus, it used the Internet to reach its stakeholders, media, and Lotus employees. Once the financial markets had been notified, IBM's Web page featured the letter from IBM CEO Louis Gerstner to Jim Manzi, Lotus CEO. Also included were the internal memo to IBM employees, press release, audio clip of Gerstner explaining the offer, and a transcript of Gerstner's 45-minute news conference. By the end of the day, 23,000 people had accessed the Web page—about double the normal traffic. In contrast, Lotus's page had a four-paragraph statement from Manzi, and a company spokesperson said Lotus would respond when it had more to say about the offer.
+        </paragraph>
+
+        <paragraph>
+            As IBM demonstrated, the Web can be an effective public relations tool. The advantage is that a company can immediately transmit its message to stakeholders without relying on intermediaries, such as newspapers and TV, to redistribute messages. Of course, mass mailing is also a method for directly reaching stakeholders, but a letter lacks the recency and multimedia features of the Web.
+        </paragraph>
+    </section>
+
+    <section id="4.3.10">
+        <title>Products and services</title>
+        <license>Creative Commons-ShareAlike 4.0 International License</license>
+
+        <paragraph>
+            There are now thousands of firms using the Internet to deliver products and services. Software companies are selling software directly from Web sites (e.g., Adobe sells fonts) and many companies deliver services via their Web site (e.g., UPS permits customers to track parcels).
+        </paragraph>
+
+        <paragraph>
+            Computer firms struggle to solve hardware and software problems for a multitude of customers. This is a problem that can easily spiral out of control. One approach is to let customers solve each other's problems. As sure as there is one customer with a problem, there is another who has solved it or who would love the opportunity to tackle a puzzler. If customers can be convinced to solve each other's problems, then this creates the possibility of lowering the cost of customer service and raising customer satisfaction levels.
+        </paragraph>
+
+        <paragraph>
+            Thus, the real task is to ensure that the customer with the problem finds the customer with the solution. Apple, like many hardware and software firms, has a simple system for improving customer service. It uses a listserv to network customers using similar products. As a result, the customers support each other, reducing the number of people that Apple has to support.
+        </paragraph>
+    </section>
+
+</document>
+<document>
+
+<label><target target-type = "page" id = "page-70">70</target></label>
+
+    <section id="4.3.11">
+        <title>Popular culture</title>
+        <license>Creative Commons-ShareAlike 4.0 International</license>
+        <content>
+            Firms have discovered that popular culture (including movies, songs, and live performances) can be used to publicize their goods. As the Internet develops, clearly labeled products and ads are appearing in virtual network games. A popular MUD, Genocide, already features well-known fast-food stores. Goalkeeper, an Internet soccer simulator, lets visitors kick a soccer ball to try at the goalkeeper. The background of the game, a soccer stadium, includes typical sports arena advertising, including a banner for ABN AMRO, one of the world's top 20 banks.
+        </content>
+    </section>
+
+    <section id="4.4">
+        <title>Conclusion</title>
+        <license>Creative Commons-ShareAlike 4.0 International</license>
+        <content>
+            As transactions are increasingly conducted electronically, a firm's Web site will be its defining image and the main point of interaction with many stakeholders. Consequently, firms must ensure that they take full advantage of the technology available to maximize their impact. A systematic approach, using the I2M matrix and modeling the behavior of others, provides a framework for designing and implementing an effective Web site that takes full advantage of the Internet tools. Integrated use of this technology, however, is not enough. An enterprise, with a jumble of different page layouts and icons, communicates disorganization. The collective image of the Web site must communicate the overall integration and message of the organization. Not only must use of Internet tools be integrated, but also a corporation's entire Web presence must be cohesive in order to communicate a consistent message to stakeholders.
+        </content>
+    </section>
+
+    <section id="4.5">
+        <title>Cases</title>
+        <license>Creative Commons-ShareAlike 4.0 International</license>
+        <case>
+            Subirana, B., and S. Palavecino. 1998. Amadeus: starting on the Internet and electronic commerce. Barcelona, Spain: IESE. ECCH 198-024-1.
+        </case>
+    </section>
+
+    <section id="4.6">
+        <title>References</title>
+        <license>Creative Commons-ShareAlike 4.0 International</license>
+        <reference>
+            Schultz, D. E., S. I. Tannenbaum, and R. F. Lauterborn. 1994. The new marketing paradigm: integrated marketing communications. Lincolnwood, IL: NTC Business Books.
+        </reference>
+        <reference>
+            Zinkhan, G. M., and R. T. Watson. 1996. Advertising trends: innovation and the process of creative destruction. Journal of Business Research 37 (3): 163-171.
+        </reference>
+    </section>
+
+    
+</document>
+	 
+
+</chapter>
